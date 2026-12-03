@@ -1,0 +1,320 @@
+{
+ "note": "서울과기대 공릉캠퍼스 명소와 역할. 좌표는 campus.json 이름(area, near)으로 찾고 c 는 예비값. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "공릉로 쪽 정문. 버스 정류장에서 내리면 바로 앞이다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The main gate on Gongneung-ro, right by the bus stop."
+   },
+   "c": [
+    -205,
+    230
+   ]
+  },
+  {
+   "id": "pond",
+   "n": "붕어방",
+   "r": 26,
+   "d": "캠퍼스 한가운데 연못. 이름처럼 붕어가 산다는 이야기가 전해진다. 벤치는 늘 누군가 차지하고 있다.",
+   "en": {
+    "n": "Bungeobang Pond",
+    "d": "The pond in the middle of campus. As the name says, people say carp live here. Someone always has the benches."
+   },
+   "c": [
+    -105,
+    -122
+   ],
+   "area": "붕어방"
+  },
+  {
+   "id": "brick",
+   "n": "다산관 붉은 벽돌",
+   "r": 22,
+   "d": "1942년에 지은 붉은 벽돌 건물. 등록문화재로, 캠퍼스에서 가장 오래된 얼굴 가운데 하나다.",
+   "en": {
+    "n": "Dasan Hall Red Brick",
+    "d": "A red brick building from 1942, now registered cultural heritage and one of the oldest faces on campus."
+   },
+   "c": [
+    -92,
+    30
+   ],
+   "near": "다산관",
+   "dz": 22
+  },
+  {
+   "id": "field",
+   "n": "종합스타디움",
+   "r": 40,
+   "d": "체육대회 날이면 학과 깃발이 줄지어 서는 운동장.",
+   "en": {
+    "n": "Main Stadium",
+    "d": "On sports day, department flags line up along this field."
+   },
+   "c": [
+    -70,
+    330
+   ],
+   "area": "종합스타디움"
+  },
+  {
+   "id": "park",
+   "n": "다빈치관 앞 공원",
+   "r": 30,
+   "d": "잔디와 나무 그늘. 점심 먹고 잠깐 앉아 있기 좋은 곳.",
+   "en": {
+    "n": "Davinci Hall Park",
+    "d": "Lawn and shade trees. A good place to sit for a bit after lunch."
+   },
+   "c": [
+    -106,
+    -300
+   ],
+   "area": "다빈치관 앞 공원"
+  },
+  {
+   "id": "hill",
+   "n": "불암산 자락",
+   "r": 30,
+   "d": "캠퍼스 동쪽으로 이어지는 불암산 비탈. 여기서 보면 캠퍼스 지붕이 한눈에 들어온다.",
+   "en": {
+    "n": "Buramsan Slopes",
+    "d": "The slopes of Buramsan east of campus. From here the campus rooftops fit in one view."
+   },
+   "c": [
+    700,
+    -500
+   ],
+   "peak": [
+    380,
+    -840,
+    740,
+    984
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 넓은 공릉캠퍼스를 발로 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the wide Gongneung campus on foot."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week of school. Today you try walking without a map app."
+     }
+    },
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 학생증 받기(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Pick up your student ID at the Administration Building (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "붕어방에서 잠깐 쉬기",
+     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다. 물속에서 뭔가 움직였다.",
+     "en": {
+      "t": "Take a break at Bungeobang Pond",
+      "say": "On a bench you flip through the club flyers. Something moved in the water."
+     }
+    },
+    {
+     "b": "제1학생회관",
+     "t": "제1학생회관 식당에서 첫 학식(E)",
+     "say": "메뉴판 앞에서 오늘의 가장 큰 고민을 한다.",
+     "en": {
+      "t": "First cafeteria meal at Student Union 1 (E)",
+      "say": "In front of the menu board you face the biggest decision of the day."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "다빈치관 앞 공원에서 동기 만나기",
+     "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
+     "en": {
+      "t": "Meet classmates at Davinci Hall Park",
+      "say": "New faces, same classes. You trade names."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 160,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and library."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출근하기",
+     "say": "밤새 돌린 실험이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
+     "en": {
+      "t": "Commute in through the main gate",
+      "say": "A notification says the overnight run finished. You walk faster."
+     }
+    },
+    {
+     "b": "테크노큐브",
+     "t": "테크노큐브 연구실 들르기(E)",
+     "say": "결과 그래프가 기대와 반대로 그려졌다. 그래도 반대라는 것도 결과다.",
+     "en": {
+      "t": "Stop by the lab in Techno Cube (E)",
+      "say": "The plot came out the opposite of what you hoped. Still, opposite is a result."
+     }
+    },
+    {
+     "b": "도서관/정보전산원",
+     "t": "도서관에서 논문 찾기(E)",
+     "say": "인용할 논문 세 편을 찾았다. 그중 한 편이 이미 같은 생각을 했다.",
+     "en": {
+      "t": "Find papers at the library (E)",
+      "say": "You find three papers to cite. One of them already had your idea."
+     }
+    },
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 연구비 서류 내기(E)",
+     "say": "서류 한 장에 도장 세 개. 담당 선생님이 빠진 칸을 짚어 준다.",
+     "en": {
+      "t": "Hand in grant paperwork at the Administration Building (E)",
+      "say": "Three stamps on one form. The officer points out the blank you missed."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "붕어방에서 머리 식히기",
+     "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
+     "en": {
+      "t": "Clear your head at Bungeobang",
+      "say": "Fresh air brings back one thread of the stuck problem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "개교기념 행사 준비. 보이지 않는 곳에서 행사를 굴린다.",
+   "color": "#2b7a4b",
+   "xp": 150,
+   "en": {
+    "n": "Staff",
+    "d": "Anniversary event prep. Running the event from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Event planning meeting at the Administration Building (E)",
+      "say": "Seating, signs, a rain plan. The minutes are on page three."
+     }
+    },
+    {
+     "spot": "brick",
+     "t": "다산관 앞 사진 자리 정하기",
+     "say": "1942년 벽돌 앞이 졸업생들이 제일 좋아하는 사진 자리다. 안내판을 비켜 세운다.",
+     "en": {
+      "t": "Pick the photo spot at Dasan Hall",
+      "say": "The 1942 brick wall is the alumni's favorite photo spot. You move the sign out of frame."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "en": {
+      "t": "Check the main gate signs",
+      "say": "You fix one arrow so visitors won't get lost."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "종합스타디움 무대 점검",
+     "say": "마이크 테스트, 하나 둘. 행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Check the stage at the stadium",
+      "say": "Mic check, one two. The event went off without a hitch. Making it hitch-free was the real work."
+     }
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "🥾",
+   "n": "저녁 산책객",
+   "d": "퇴근길에 캠퍼스를 지나 불암산 쪽으로 걷는다.",
+   "color": "#b35c1e",
+   "xp": 140,
+   "en": {
+    "n": "Evening Walker",
+    "d": "After work, through campus and on toward Buramsan."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "퇴근길에 운동화를 갈아 신고 캠퍼스로 들어선다.",
+     "en": {
+      "t": "Walk in through the main gate",
+      "say": "You switch to sneakers after work and head into campus."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "붕어방 한 바퀴",
+     "say": "물가에 비친 가로등 불빛이 흔들린다.",
+     "en": {
+      "t": "A lap around Bungeobang",
+      "say": "Streetlights shimmer on the water."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "종합스타디움 트랙 걷기",
+     "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
+     "en": {
+      "t": "Walk the stadium track",
+      "say": "The sun sets over the track. Ten thousand steps again today."
+     }
+    },
+    {
+     "spot": "hill",
+     "t": "불암산 자락까지 올라가기",
+     "say": "숨이 찰 즈음 뒤를 돌아본다. 캠퍼스 불빛이 하나둘 켜진다.",
+     "en": {
+      "t": "Climb up the Buramsan slopes",
+      "say": "Out of breath, you look back. Campus lights come on one by one."
+     }
+    }
+   ]
+  }
+ ]
+}

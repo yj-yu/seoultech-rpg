@@ -1,0 +1,171 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   지도는 서울과학기술대학교 공릉캠퍼스(OSM way 380910936). start 는 정문 안쪽, yaw 는 대학본부 쪽. */
+window.SCHOOL = {
+ "id": "seoultech",
+ "short": [
+  "서울과기대",
+  "SeoulTech"
+ ],
+ "full": [
+  "서울과학기술대학교",
+  "Seoul National University of Science and Technology"
+ ],
+ "campus": [
+  "공릉캠퍼스",
+  "Gongneung campus"
+ ],
+ "start": [
+  -195,
+  222
+ ],
+ "yaw": 2.02,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "캠퍼스 산책러",
+   "Campus Stroller"
+  ],
+  [
+   5,
+   "지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "붕어방 벤치 단골",
+   "Bungeobang Bench Regular"
+  ],
+  [
+   12,
+   "도서관 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "연구실 야행성",
+   "Lab Night Owl"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "캠퍼스 안내자",
+   "Campus Guide"
+  ],
+  [
+   30,
+   "서울과기대 전설",
+   "SeoulTech Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "lib",
+   "t": [
+    "도서관 찾아가기",
+    "Visit the library"
+   ],
+   "kind": "library",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "lab",
+   "t": [
+    "연구동 세 곳 둘러보기",
+    "Visit three research buildings"
+   ],
+   "kind": "lab",
+   "goal": 3,
+   "xp": 100
+  },
+  {
+   "id": "food",
+   "t": [
+    "학생회관 식당 두 곳 찾기",
+    "Find both student union cafeterias"
+   ],
+   "kind": "food",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "club",
+   "t": [
+    "체육관이나 동아리실 들르기",
+    "Drop by the gym or the club rooms"
+   ],
+   "kind": "club",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "brick",
+   "t": [
+    "붉은 벽돌 옛 건물 두 곳(다산관, 대륙관) 찾기",
+    "Find the two old red brick halls (Dasan, Daeryuk)"
+   ],
+   "rx": "^(다산관|대륙관)$",
+   "goal": 2,
+   "xp": 90
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "학사(기숙사) 세 곳 둘러보기",
+    "Tour three dorms"
+   ],
+   "kind": "dorm",
+   "goal": 3,
+   "xp": 80
+  }
+ ],
+ "testBuilding": "대학본부"
+};
+document.documentElement.style.setProperty("--c1", "#0b3d91");
+document.documentElement.style.setProperty("--c2", "#d4202a");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#1a3b73",
+  "accent": "#ff6b5b"
+ },
+ "mascot": {
+  "kind": "dragon",
+  "body": "#d9443a",
+  "belly": "#f2e9e4",
+  "accent": "#3c7be0",
+  "dark": "#8a2a24",
+  "name": [
+   "테크뇽",
+   "Tech-nyong"
+  ],
+  "about": [
+   "서울과기대 아기 용 테크뇽은 붕어방 연못에 모인 학생들의 소원에서 태어났어요. 연못에 빠진 학생을 구하다 뿔 하나가 깨졌대요.",
+   "Tech-nyong is a baby dragon born from wishes made at the Bungeobang pond. One horn chipped when it saved a student who fell in."
+  ],
+  "lines": [
+   [
+    "붕어방에 동전 던지지 마세요. 제 집이에요.",
+    "Please don't toss coins in Bungeobang. That's my home."
+   ]
+  ],
+  "source": "https://www.seoultech.ac.kr/site/www/mascot/Techdragon_guide.pdf",
+  "emoji": "🐲"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-225.1, 247.3], "name": ["서울과학기술대학교 정문", "SeoulTech Main Gate"], "plate": ["서울과학기술대학교", "SEOULTECH"], "about": ["서울과학기술대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "SeoulTech Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "changeui", "kind": "gate", "style": "frame", "at": [321.8, 100.9], "name": ["창의문", "Changeui Gate"], "plate": ["창의문", "CHANGEUI GATE"], "about": ["공릉 쪽으로 난 창의문. 이름처럼 새로운 생각이 드나드는 문이에요.", "Changeui Gate on the Gongneung side. As the name says, a gate for new ideas."]},
+ {"id": "clock", "kind": "clocktower", "at": [-109.7, 24], "name": ["캠퍼스 시계", "Campus Clock"], "about": ["캠퍼스 한가운데 시계. 수업 시간 맞추기 좋아요.", "The clock in the middle of campus, handy for getting to class on time."], "h": 8, "r": 0.9}
+];
