@@ -1,0 +1,98 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "붕어방 앞 벤치는 공강 때 앉기 좋은 명당이에요.",
+   "en": "The benches by Bungeobang pond are the best spot for a free period."
+  },
+  {
+   "t": "테크뇽이 붕어방에서 학생들 소원으로 태어났대요. 저도 소원 하나 빌고 왔어요.",
+   "en": "Techdragon was born in Bungeobang from students' wishes. I went and made one too."
+  },
+  {
+   "t": "학교 상징 동물이 흑룡이래요. 이름만 들으면 기말고사도 이길 것 같아요.",
+   "en": "The school animal is a black dragon. Just the name makes me think I can beat finals."
+  },
+  {
+   "t": "바로 옆이 경춘선 숲길이에요. 옛 철길 위를 걷는 기분이 묘해요.",
+   "en": "The Gyeongchun Line Forest Trail is right next door. Walking on the old rail line feels strange in a nice way."
+  },
+  {
+   "t": "동쪽으로 불암산이 보여요. 가을에 물들면 한참 보게 돼요.",
+   "en": "You can see Buramsan to the east. When the leaves turn, I stare for a while."
+  },
+  {
+   "t": "여기서 드라마를 많이 찍었대요. 저도 어딘가 배경에 찍혔을지 몰라요.",
+   "en": "Lots of dramas were filmed here. I might be in the background of one."
+  },
+  {
+   "t": "학교 생일이 4월 15일이래요. 1910년부터 세면 나이가 꽤 많아요.",
+   "en": "The school's birthday is April 15. Counting from 1910, it's pretty old."
+  },
+  {
+   "t": "이름이 여러 번 바뀌어서 부모님은 아직 옛날 이름으로 불러요.",
+   "en": "The name changed so many times that my parents still use an old one."
+  },
+  {
+   "t": "붉은 벽돌 건물 사이를 걸으면 시간 여행하는 기분이에요.",
+   "en": "Walking between the red brick buildings feels like time travel."
+  },
+  {
+   "t": "캠퍼스가 넓어서 수업 사이 이동이 그냥 운동이에요.",
+   "en": "The campus is big, so getting between classes counts as exercise."
+  },
+  {
+   "t": "학교 나무가 소나무래요. 사계절 푸르니까 제 학점도 그랬으면 해요.",
+   "en": "The school tree is the pine. Evergreen, like I hope my grades stay."
+  },
+  {
+   "t": "해방 뒤엔 이 자리를 서울대 공대가 썼대요. 땅에도 역사가 있네요.",
+   "en": "After liberation, Seoul National University's engineering college used this land. Even the ground has history."
+  },
+  {
+   "t": "시험 기간엔 정문 밖에서 먹는 한 끼가 하루의 낙이에요.",
+   "en": "During exams, one meal outside the main gate is the highlight of my day."
+  },
+  {
+   "t": "봄엔 사진 찍는 사람이 많아요. 어디서 찍어도 배경이 좋거든요.",
+   "en": "In spring lots of people take photos. Every background works."
+  }
+ ],
+ "near": [
+  {
+   "rx": "다산관|창학관",
+   "t": "다산관이랑 창학관은 쌍둥이 건물이래요. 땅 밑 통로로 이어져 있대요.",
+   "en": "Dasan Hall and Changhak Hall are twins, linked by an underground passage."
+  },
+  {
+   "rx": "대륙관",
+   "t": "대륙관은 원래 광산학과 건물이었대요. 벽돌 색이 참 좋아요.",
+   "en": "Daeryuk Hall used to house the mining department. I love the color of that brick."
+  },
+  {
+   "rx": "도서관",
+   "t": "도서관 열람실 자리는 시험 2주 전부터 치열해요.",
+   "en": "Reading room seats get fierce two weeks before exams."
+  },
+  {
+   "rx": "다빈치관",
+   "t": "다빈치관 안에 미술관이 있어요. 머리 식히러 가끔 들러요.",
+   "en": "There's an art museum inside Da Vinci Hall. I drop by to clear my head."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관 근처는 동아리 홍보하는 목소리가 끊이질 않아요.",
+   "en": "Around the Student Union there's always someone promoting a club."
+  },
+  {
+   "rx": "학사",
+   "t": "기숙사 택배함 앞은 저녁마다 작은 장터 같아요.",
+   "en": "The dorm parcel lockers look like a tiny market every evening."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관 다녀오면 다음 수업은 조금 졸려요. 그래도 개운해요.",
+   "en": "After the gym I'm a bit sleepy in the next class. Still refreshed though."
+  }
+ ]
+}
