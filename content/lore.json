@@ -94,5 +94,147 @@
    "t": "체육관 다녀오면 다음 수업은 조금 졸려요. 그래도 개운해요.",
    "en": "After the gym I'm a bit sleepy in the next class. Still refreshed though."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "개강과 새내기",
+   "en": "Semester start",
+   "hint": "제1학생회관에서 동아리 홍보 구경하기",
+   "hintEn": "Check out club promos at Student Union 1",
+   "rx": "제1학생회관",
+   "xp": 50,
+   "say": "개강 첫 주라 학생회관 계단에 홍보 전단이 쌓여 있어요.",
+   "sayEn": "First week of class, and flyers are piled on the Student Union stairs."
+  },
+  {
+   "id": "founding",
+   "months": [
+    4
+   ],
+   "icon": "🎂",
+   "t": "개교기념일 4월 15일",
+   "en": "Founding Day, April 15",
+   "hint": "1910년의 흔적이 남은 다산관 가 보기",
+   "hintEn": "Visit Dasan Hall, a link back to 1910",
+   "rx": "다산관",
+   "xp": 70,
+   "say": "4월 15일이 개교기념일이래요. 1910년부터 따지면 엄청 오래된 학교예요.",
+   "sayEn": "April 15 is Founding Day. Counting from 1910, this school is really old."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "도서관에서 두 시간 버티기",
+   "hintEn": "Hold out two hours in the library",
+   "kind": "library",
+   "xp": 60,
+   "say": "중간고사 주간엔 붕어방 벤치에서도 다들 필기 노트를 보고 있어요.",
+   "sayEn": "During midterms even the benches by the pond are full of people reading notes."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "제2학생회관 앞 무대 쪽으로 가 보기",
+   "hintEn": "Head toward the stage by Student Union 2",
+   "rx": "제2학생회관",
+   "xp": 60,
+   "say": "축제 주간이라 저녁마다 운동장 쪽에서 음악이 넘어와요.",
+   "sayEn": "It's festival week, so music drifts over from the field every evening."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "창학관 빈 강의실 찾아 정리하기",
+   "hintEn": "Find an empty room in Changhak Hall to review",
+   "rx": "창학관",
+   "xp": 60,
+   "say": "기말이 끝나면 경춘선 숲길을 끝까지 걸어 보려고요.",
+   "sayEn": "After finals I'm going to walk the old railway trail all the way."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "조용해진 기숙사 한 바퀴",
+   "hintEn": "Take a lap around the quiet dorms",
+   "kind": "dorm",
+   "xp": 50,
+   "say": "방학엔 연구실 사람들만 남아서 캠퍼스가 꽤 넓어 보여요.",
+   "sayEn": "Over break only lab people are left, and campus suddenly looks huge."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 수강 정정",
+   "en": "Fall add and drop",
+   "hint": "대학본부에 들러 서류 확인하기",
+   "hintEn": "Check your paperwork at the University Headquarters",
+   "rx": "대학본부",
+   "xp": 50,
+   "say": "수강 정정 기간엔 다들 휴대폰 시계만 봐요.",
+   "sayEn": "During add and drop, everyone just stares at their phone clock."
+  },
+  {
+   "id": "autumn",
+   "months": [
+    11
+   ],
+   "icon": "🍁",
+   "t": "붉은 벽돌과 단풍",
+   "en": "Red brick and fall leaves",
+   "hint": "대륙관 앞에서 단풍 구경하기",
+   "hintEn": "See the autumn color by Daeryuk Hall",
+   "rx": "대륙관",
+   "xp": 60,
+   "say": "가을엔 대륙관 벽돌이 단풍이랑 색이 비슷해져요.",
+   "sayEn": "In fall, Daeryuk Hall's brick almost matches the leaves."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "100주년기념관 앞 졸업 사진 구경하기",
+   "hintEn": "Catch graduation photos at the Centennial Hall",
+   "rx": "100주년기념관",
+   "xp": 50,
+   "say": "겨울엔 불암산 능선에 눈이 얹힌 게 학교에서도 보여요.",
+   "sayEn": "In winter you can see snow on the Buramsan ridge from campus."
+  }
  ]
 }
