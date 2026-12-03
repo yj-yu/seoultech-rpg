@@ -126,6 +126,36 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "incub",
+   "t": [
+    "창업보육센터 두 곳 들르기",
+    "Visit both startup incubators"
+   ],
+   "rx": "창업보육센터",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "century",
+   "t": [
+    "100주년기념관과 창학관에서 학교 역사 느끼기",
+    "Feel the school's history at the Centennial Hall and Changhak Hall"
+   ],
+   "rx": "100주년기념관|창학관",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "unions",
+   "t": [
+    "제1, 제2학생회관 모두 들르기",
+    "Visit both student centers"
+   ],
+   "rx": "학생회관",
+   "goal": 2,
+   "xp": 50
   }
  ],
  "testBuilding": "대학본부"
