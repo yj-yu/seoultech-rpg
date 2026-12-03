@@ -210,3 +210,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
     ["cube", "테크노큐브", "Techno Cube", "테크노큐브", null, 3.5],
     ["mirae", "미래관", "Mirae Hall", "미래관", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["부대찌개", "Army base stew", "🍲", 1.14, 170], ["공릉동 국수", "Gongneung noodles", "🍜", 1.17, 110]];
