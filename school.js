@@ -169,3 +169,14 @@ window.SCHOOL.landmarks = [
  {"id": "changeui", "kind": "gate", "style": "frame", "at": [321.8, 100.9], "name": ["창의문", "Changeui Gate"], "plate": ["창의문", "CHANGEUI GATE"], "about": ["공릉 쪽으로 난 창의문. 이름처럼 새로운 생각이 드나드는 문이에요.", "Changeui Gate on the Gongneung side. As the name says, a gate for new ideas."]},
  {"id": "clock", "kind": "clocktower", "at": [-109.7, 24], "name": ["캠퍼스 시계", "Campus Clock"], "about": ["캠퍼스 한가운데 시계. 수업 시간 맞추기 좋아요.", "The clock in the middle of campus, handy for getting to class on time."], "h": 8, "r": 0.9}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["gate", "정문", "Main Gate", null, [-200, 215], 3.5],
+    ["hq", "대학본부", "Administration Bldg", "대학본부", null, 3.5],
+    ["pond", "붕어방", "Bungeobang", null, [-105, -122], 3.5],
+    ["lib", "도서관", "Central Library", "도서관/정보전산원", null, 3.5],
+    ["union", "제1학생회관", "Student Union 1", "제1학생회관", null, 3.5],
+    ["cube", "테크노큐브", "Techno Cube", "테크노큐브", null, 3.5],
+    ["mirae", "미래관", "Mirae Hall", "미래관", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
