@@ -17,3 +17,4 @@
 | 내용 | 출처 |
 | --- | --- |
 | 1910년 4월 15일 개교, 옛 교명(경성공립직업학교, 경기공업고등학교, 경기공업전문대학, 1988년 서울산업대학), 2012년 3월 일반대 전환, 교지 약 55만 제곱미터, 대륙관 옛 광산학과 건물, 2004년 중앙도서관과 장서, 2013년 다빈치관 미술관 | 한국어 위키백과 「서울과학기술대학교」 https://ko.wikipedia.org/wiki/서울과학기술대학교 |
+| 2025년 어의대동제(5월 14~16일), 게임 속 이달의 행사 | https://www.seoultech.ac.kr/service/info/notice?do=commonview&searchtext=&searchtype=-1&nowpage=1&bnum=4691&bidx=559013&cate=10&profboardidx= |
