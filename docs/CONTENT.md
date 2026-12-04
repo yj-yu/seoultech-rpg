@@ -18,3 +18,15 @@
 | --- | --- |
 | 1910년 4월 15일 개교, 옛 교명(경성공립직업학교, 경기공업고등학교, 경기공업전문대학, 1988년 서울산업대학), 2012년 3월 일반대 전환, 교지 약 55만 제곱미터, 대륙관 옛 광산학과 건물, 2004년 중앙도서관과 장서, 2013년 다빈치관 미술관 | 한국어 위키백과 「서울과학기술대학교」 https://ko.wikipedia.org/wiki/서울과학기술대학교 |
 | 2025년 어의대동제(5월 14~16일), 게임 속 이달의 행사 | https://www.seoultech.ac.kr/service/info/notice?do=commonview&searchtext=&searchtype=-1&nowpage=1&bnum=4691&bidx=559013&cate=10&profboardidx= |
+
+## 이야기 길(tales.json)
+
+`content/tales.json`의 이야기 길 세 개(붕어방에서 태어난 아기 용, 어의궁 터에서 공릉까지, 옛 철길과 불암산 사이)와 명물 11개는 위 표의 자료에 아래 자료를 더해 썼다. 문장은 새로 썼다.
+
+| 내용 | 출처 |
+| --- | --- |
+| 테크뇽 탄생(붕어방 소원), 파란 뿔(집중)과 빨간 뿔(놀이), 부러진 뿔, 중앙 동아리를 만드는 꿈 | 학교 마스코트 안내 https://www.seoultech.ac.kr/site/www/mascot/Techdragon_guide.pdf (2026-12-04 확인) |
+| 경춘선 숲길 | 내 손안에 서울 https://mediahub.seoul.go.kr/archives/2015175 |
+| 어의관, 동아리실, 경춘숲공원, 종합스타디움 이름과 위치 | OpenStreetMap |
+
+어의관 이름이 어의궁에서 왔다는 공식 설명은 찾지 못해 이야기에서는 "떠올리게 한다"로만 썼다.
