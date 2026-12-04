@@ -480,13 +480,13 @@
    "n": "오늘의 기억 카드",
    "d": "가상의 전시를 위해 만든 디지털 기념 카드. 실제 전시품이나 학생 작품이 아니다.",
    "at": {
-    "near": "^100주년기념관$"
+    "near": "^다빈치관$"
    },
-   "h": "백 년을 기념하는 건물의 바깥쪽",
+   "h": "미술관이 있는 건물 바깥쪽",
    "en": {
     "n": "Today's Memory Card",
     "d": "A digital keepsake created for the fictional exhibit, not a real exhibit or student artwork.",
-    "h": "Outside the building that celebrates a century"
+    "h": "Outside the building that houses the art museum"
    }
   }
  ],
