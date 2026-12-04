@@ -374,5 +374,141 @@
     "d": "A little palette found outside the Davinci Hall art museum."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "technyongsuit",
+   "icon": "🐉",
+   "n": "테크뇽 인형탈 응원단",
+   "role": "붕어방 연못가에서 손을 흔드는 아기 용 탈 응원단원",
+   "at": {
+    "area": "^붕어방$"
+   },
+   "trail": "technyong",
+   "find": "horn",
+   "lines": [
+    "뇽뇽! 나 테크뇽이야. 이 붕어방에 모인 학생들 소원에서 태어났어.",
+    "집중할 땐 파란 뿔이, 신나게 놀 땐 빨간 뿔이 빛나. 오늘은 둘 다 반짝이는 중.",
+    "물에 빠진 학생을 구하다 뿔 하나가 부러졌어. 그 자국은 용기의 표시래.",
+    "부러진 뿔 조각이 연못가 어딘가 있을 거야. 그리고 동전은 던지지 마. 여기 내 집이야."
+   ],
+   "en": {
+    "n": "Technyong mascot cheerleader",
+    "role": "A cheer squad member in a baby-dragon suit waving by the pond",
+    "lines": [
+     "Nyong! I'm Technyong. I was born from the wishes students made at Bungeobang.",
+     "My blue horn glows when I focus, my red horn when I play hard. Today both are shining.",
+     "I broke a horn rescuing a student who fell in the water. They say the scar is a mark of courage.",
+     "A piece of that horn is somewhere by the pond. And please don't toss coins in. This is my home."
+    ]
+   }
+  },
+  {
+   "id": "bluereader",
+   "icon": "📘",
+   "n": "열람실 파란 뿔 새내기",
+   "role": "시험 기간 내내 도서관에 사는 1학년",
+   "at": {
+    "near": "^도서관/정보전산원$"
+   },
+   "find": "bluelight",
+   "lines": [
+    "쉿, 여기선 조용히요. 시험 기간이라 열람실이 온통 파래요.",
+    "이 도서관에 책이 60만 권 넘게 있대요. 2004년에 문을 열었고요.",
+    "테크뇽 파란 뿔이 집중할 때 빛난다잖아요. 저도 지금 빛나는 중이에요. 아마도요.",
+    "누가 자리를 떴는데 파란 빛이 남아 있더라고요. 가서 한번 보세요."
+   ],
+   "en": {
+    "n": "Blue-horn reading room freshman",
+    "role": "A freshman who lives in the library all exam season",
+    "lines": [
+     "Shh, quiet here. It's exam season, so the reading room is all blue.",
+     "This library has over 600,000 books. It opened in 2004.",
+     "Technyong's blue horn glows when you focus, right? I'm glowing right now. Probably.",
+     "Someone left their seat and a blue light stayed behind. Go take a look."
+    ]
+   }
+  },
+  {
+   "id": "dasanalum",
+   "icon": "🧱",
+   "n": "다산관 동문",
+   "role": "옛 학교 이름을 아직 입에 달고 사는 졸업생",
+   "at": {
+    "near": "^다산관$"
+   },
+   "trail": "eoui1910",
+   "find": "brick",
+   "lines": [
+    "이 붉은 벽돌 건물이 1942년에 지은 다산관이에요. 등록문화재지요.",
+    "쌍둥이 건물 창학관이랑 땅 밑 통로로 이어져 있어서, 비 오는 날엔 우산 없이도 건너갔어요.",
+    "학교 이름이 여러 번 바뀌어서 우리 부모님은 아직 옛 이름으로 불러요. 지금 이름은 2010년 9월부터고요.",
+    "1910년 어의궁 터에서 시작한 길을 따라 걸어 봐요. 벽돌 조각도 근처에 하나 있을 거예요."
+   ],
+   "en": {
+    "n": "Dasan Hall alumna",
+    "role": "A graduate who still slips into the school's old names",
+    "lines": [
+     "This red-brick building is Dasan Hall, built in 1942. It's registered heritage.",
+     "It's linked to its twin, Changhak Hall, by an underground passage, so on rainy days we crossed without umbrellas.",
+     "The school changed names so many times my parents still use an old one. The current name dates from September 2010.",
+     "Follow the route that starts from the Eouigung site in 1910. There's a brick fragment around here too."
+    ]
+   }
+  },
+  {
+   "id": "railwalker",
+   "icon": "🛤️",
+   "n": "경춘선 숲길 산책 주민",
+   "role": "저녁마다 옛 철길을 따라 걷는 동네 주민",
+   "at": {
+    "area": "^경춘숲공원$"
+   },
+   "trail": "gyeongchun",
+   "find": "rail",
+   "lines": [
+    "옛날엔 여기로 경춘선 기차가 다녔어요. 이제는 이렇게 숲길이 됐지.",
+    "철로 위를 걷다 보면 기차 대신 내가 다음 역으로 가는 기분이 들어요.",
+    "학교 쪽 교정은 드라마 촬영지로도 유명하더라고. 정문 근처에서 촬영하는 걸 몇 번 봤어요.",
+    "침목에서 떨어진 나무 조각이 하나 있을 텐데, 기념으로 가져가요. 불암산 쪽으로 해 지는 것도 보고 가고."
+   ],
+   "en": {
+    "n": "Gyeongchun Line trail walker",
+    "role": "A neighbor who walks the old railway every evening",
+    "lines": [
+     "Gyeongchun Line trains used to run right here. Now it's a forest trail.",
+     "Walking on the rails, it feels like I'm the one heading to the next station instead of the train.",
+     "The campus over there is a popular drama filming spot. I've seen shoots near the main gate a few times.",
+     "There should be a wooden chip from an old sleeper. Take it as a keepsake. And catch the sunset toward Buramsan."
+    ]
+   }
+  },
+  {
+   "id": "feststaff",
+   "icon": "🎪",
+   "n": "어의대동제 준비 학생",
+   "role": "5월 축제 무대 설치를 돕는 총학생회 일꾼",
+   "at": {
+    "area": "^종합스타디움$"
+   },
+   "trail": "technyong",
+   "find": "redlight",
+   "lines": [
+    "5월 어의대동제 무렵이면 이 근처가 통째로 빨갛게 달아올라요.",
+    "축제 이름은 1910년 첫 학교가 있던 어의궁 터에서 왔어요. 출발점을 축제로 기억하는 거죠.",
+    "무대 설치는 고되지만 첫 곡이 울리는 순간 피로가 다 날아가요.",
+    "테크뇽 빨간 뿔 빛이 운동장에 남아 있을 거예요. 뛰다 보면 눈에 띄어요."
+   ],
+   "en": {
+    "n": "Eoui Festival crew",
+    "role": "A student council member helping set up the May festival stage",
+    "lines": [
+     "Around the May Eoui Daedongje, this whole area glows red.",
+     "The festival is named after the Eouigung site where the first school stood in 1910. We remember where we started through the festival.",
+     "Setting up the stage is tiring, but the moment the first song plays, it all goes away.",
+     "Technyong's red-horn light should still be on the field. You'll notice it while you run around."
+    ]
+   }
+  }
  ]
 }
