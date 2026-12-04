@@ -510,5 +510,48 @@
     ]
    }
   }
- ]
+ ],
+ "clubs": [
+ {
+  "n": "록 밴드 동아리 Semachi",
+  "d": "정기 공연으로 록 밴드 음악을 들려준다. 합주가 끝나면 다음 곡 셋리스트 회의.",
+  "en": {
+   "n": "Semachi rock band club",
+   "d": "They play rock at regular concerts. After practice comes the setlist meeting for the next show."
+  }
+ },
+ {
+  "n": "농구 동아리 SPABA",
+  "d": "스포츠맨십을 앞세우는 농구 동아리. 슛 연습 줄이 천막 앞까지 이어진다.",
+  "en": {
+   "n": "SPABA basketball club",
+   "d": "A basketball club that puts sportsmanship first. The line for shooting practice reaches the tent."
+  }
+ },
+ {
+  "n": "사진 동아리 Eoeui Sajin Ban",
+  "d": "사진 예술과 촬영 기술을 함께 익힌다. 붕어방 물빛이 단골 소재.",
+  "en": {
+   "n": "Eoeui Photo Club",
+   "d": "They learn photographic art and camera skills together. The light on Bungeobang pond is a favorite subject."
+  }
+ },
+ {
+  "n": "보드게임 동아리 TABOTA",
+  "d": "보드게임으로 친해지는 동아리. 한 판만 하자던 게임이 세 판째다.",
+  "en": {
+   "n": "TABOTA board game club",
+   "d": "A club that makes friends over board games. The just one round game is now on round three."
+  }
+ },
+ {
+  "n": "천문 동아리 Sirius",
+  "d": "밤하늘의 별을 관측한다. 맑은 날은 운동장 한쪽에 망원경을 세운다.",
+  "en": {
+   "n": "Sirius astronomy club",
+   "d": "They observe the night sky. On clear evenings a telescope goes up at the edge of the field."
+  }
+ },
+ null
+]
 }
