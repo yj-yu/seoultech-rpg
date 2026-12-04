@@ -241,8 +241,10 @@
    },
    "en": {
     "n": "Tech-nyong horn chip",
-    "d": "A tiny piece of the horn Tech-nyong chipped saving a student at Bungeobang."
-   }
+    "d": "A tiny piece of the horn Tech-nyong chipped saving a student at Bungeobang.",
+    "h": "At the edge of the pond where wishes gather"
+   },
+   "h": "소원이 모이는 연못 물가"
   },
   {
    "id": "bluelight",
@@ -254,8 +256,10 @@
    },
    "en": {
     "n": "Blue horn glow",
-    "d": "A blue light left beside someone focusing hard in the reading room."
-   }
+    "d": "A blue light left beside someone focusing hard in the reading room.",
+    "h": "Near a reading room full of book smell"
+   },
+   "h": "책 냄새 가득한 열람실 근처"
   },
   {
    "id": "redlight",
@@ -267,8 +271,10 @@
    },
    "en": {
     "n": "Red horn glow",
-    "d": "A red light left where someone was playing on the field."
-   }
+    "d": "A red light left where someone was playing on the field.",
+    "h": "A wide yard ringed by a running track"
+   },
+   "h": "트랙이 둘러싼 넓은 마당"
   },
   {
    "id": "blackdragon",
@@ -280,8 +286,10 @@
    },
    "en": {
     "n": "Black dragon scale",
-    "d": "A scale from the black dragon, chosen as the school's symbol animal in 2014."
-   }
+    "d": "A scale from the black dragon, chosen as the school's symbol animal in 2014.",
+    "h": "In front of the building where school decisions are made"
+   },
+   "h": "학교 일을 정하는 큰 건물 앞"
   },
   {
    "id": "pine",
@@ -293,8 +301,10 @@
    },
    "en": {
     "n": "Pine needles",
-    "d": "Needles from the school tree, green all year."
-   }
+    "d": "Needles from the school tree, green all year.",
+    "h": "An evergreen beside the building marking a century"
+   },
+   "h": "백 년을 기념하는 건물 곁 푸른 나무"
   },
   {
    "id": "brick",
@@ -306,8 +316,10 @@
    },
    "en": {
     "n": "1942 brick chip",
-    "d": "A small chip like the red bricks of Dasan Hall."
-   }
+    "d": "A small chip like the red bricks of Dasan Hall.",
+    "h": "Next to a red building put up in 1942"
+   },
+   "h": "1942년에 지은 붉은 건물 옆"
   },
   {
    "id": "tunnelmap",
@@ -319,8 +331,10 @@
    },
    "en": {
     "n": "Tunnel sketch map",
-    "d": "A sketch of the underground passage linking Dasan and Changhak Halls."
-   }
+    "d": "A sketch of the underground passage linking Dasan and Changhak Halls.",
+    "h": "One of the twins joined underground"
+   },
+   "h": "땅 밑으로 이어진 쌍둥이 중 한쪽"
   },
   {
    "id": "orebit",
@@ -332,8 +346,10 @@
    },
    "en": {
     "n": "Ore sample",
-    "d": "A mineral sample from Daeryuk Hall's mining department days."
-   }
+    "d": "A mineral sample from Daeryuk Hall's mining department days.",
+    "h": "Beside the brick building where mining was once taught"
+   },
+   "h": "광산 공부하던 벽돌 건물 곁"
   },
   {
    "id": "rail",
@@ -345,8 +361,10 @@
    },
    "en": {
     "n": "Old railroad tie",
-    "d": "A splinter from an old tie on the Gyeongchun trail."
-   }
+    "d": "A splinter from an old tie on the Gyeongchun trail.",
+    "h": "Old tracks where people walk instead of trains"
+   },
+   "h": "기차 대신 사람이 다니는 옛 철길"
   },
   {
    "id": "script",
@@ -358,8 +376,10 @@
    },
    "en": {
     "n": "Drama script page",
-    "d": "A script page blown away from a shoot near the main gate."
-   }
+    "d": "A script page blown away from a shoot near the main gate.",
+    "h": "The school entrance where film crews often linger"
+   },
+   "h": "촬영팀이 자주 서성이는 학교 입구"
   },
   {
    "id": "palette",
@@ -371,8 +391,10 @@
    },
    "en": {
     "n": "Davinci Hall palette",
-    "d": "A little palette found outside the Davinci Hall art museum."
-   }
+    "d": "A little palette found outside the Davinci Hall art museum.",
+    "h": "In front of the building named after a Renaissance genius"
+   },
+   "h": "르네상스 천재 이름을 단 건물 앞"
   }
  ],
  "folks": [
@@ -393,15 +415,17 @@
     "부러진 뿔 조각이 연못가 어딘가 있을 거야. 그리고 동전은 던지지 마. 여기 내 집이야."
    ],
    "en": {
-    "n": "Technyong mascot cheerleader",
+    "n": "Tech-nyong mascot cheerleader",
     "role": "A cheer squad member in a baby-dragon suit waving by the pond",
     "lines": [
-     "Nyong! I'm Technyong. I was born from the wishes students made at Bungeobang.",
+     "Nyong! I'm Tech-nyong. I was born from the wishes students made at Bungeobang.",
      "My blue horn glows when I focus, my red horn when I play hard. Today both are shining.",
      "I broke a horn rescuing a student who fell in the water. They say the scar is a mark of courage.",
      "A piece of that horn is somewhere by the pond. And please don't toss coins in. This is my home."
-    ]
-   }
+    ],
+    "after": ["You made it around! Did you find the horn piece? If not, that's fine. The pond gives things back eventually.", "Come back in spring. When flowers bloom around Bungeobang, even I want to take the costume off for a photo."]
+   },
+   "after": ["다 돌고 왔구나! 뿔 조각은 찾았어? 못 찾았어도 괜찮아. 연못이 언젠가 돌려줄 거야.", "봄에 다시 와. 붕어방 둘레에 꽃이 피면 나도 탈 벗고 사진 찍고 싶어지거든."]
   },
   {
    "id": "bluereader",
@@ -424,7 +448,7 @@
     "lines": [
      "Shh, quiet here. It's exam season, so the reading room is all blue.",
      "This library has over 600,000 books. It opened in 2004.",
-     "Technyong's blue horn glows when you focus, right? I'm glowing right now. Probably.",
+     "Tech-nyong's blue horn glows when you focus, right? I'm glowing right now. Probably.",
      "Someone left their seat and a blue light stayed behind. Go take a look."
     ]
    }
@@ -453,8 +477,10 @@
      "It's linked to its twin, Changhak Hall, by an underground passage, so on rainy days we crossed without umbrellas.",
      "The school changed names so many times my parents still use an old one. The current name dates from September 2010.",
      "Follow the route that starts from the Eouigung site in 1910. There's a brick fragment around here too."
-    ]
-   }
+    ],
+    "after": ["You walked it all. Once you reach the main office, more than a century of moving lines up in a row.", "I took my graduation photo on the Dasan Hall steps. Those steps haven't changed a bit."]
+   },
+   "after": ["끝까지 걸었네요. 대학본부까지 오면 백 년 넘는 이사가 한 줄로 이어져 보이지요.", "저는 졸업식 날 다산관 계단에서 사진을 찍었어요. 그 계단, 지금도 그대로예요."]
   },
   {
    "id": "railwalker",
@@ -480,8 +506,10 @@
      "Walking on the rails, it feels like I'm the one heading to the next station instead of the train.",
      "The campus over there is a popular drama filming spot. I've seen shoots near the main gate a few times.",
      "There should be a wooden chip from an old sleeper. Take it as a keepsake. And catch the sunset toward Buramsan."
-    ]
-   }
+    ],
+    "after": ["Did you see Buramsan? At dusk the ridge turns red, almost the color of the campus bricks.", "Come again in autumn. When the trees by the tracks turn, twice as many people come out to walk."]
+   },
+   "after": ["불암산까지 보고 왔어요? 해 질 녘엔 능선이 붉어져서 학교 벽돌 색이랑 비슷해져요.", "가을에 다시 와요. 철길 옆 나무들이 물들면 걷는 사람이 두 배로 늘어요."]
   },
   {
    "id": "feststaff",
@@ -506,9 +534,11 @@
      "Around the May Eoui Daedongje, this whole area glows red.",
      "The festival is named after the Eouigung site where the first school stood in 1910. We remember where we started through the festival.",
      "Setting up the stage is tiring, but the moment the first song plays, it all goes away.",
-     "Technyong's red-horn light should still be on the field. You'll notice it while you run around."
-    ]
-   }
+     "Tech-nyong's red-horn light should still be on the field. You'll notice it while you run around."
+    ],
+    "after": ["Back from the loop? During the festival, the whole path you just walked turns into booths.", "My favorite moment is when the first stage lights come on. Come see it in May."]
+   },
+   "after": ["한 바퀴 돌고 왔어요? 축제 땐 지금 걸은 길이 전부 부스로 바뀌어요.", "저는 첫 무대 조명이 켜지는 순간이 제일 좋아요. 5월에 꼭 와서 봐요."]
   }
  ],
  "clubs": [

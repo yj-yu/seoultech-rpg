@@ -154,8 +154,8 @@
    "hintEn": "Head toward the stage by Student Union 2",
    "rx": "제2학생회관",
    "xp": 60,
-   "say": "축제 주간이라 저녁마다 운동장 쪽에서 음악이 넘어와요.",
-   "sayEn": "It's festival week, so music drifts over from the field every evening."
+   "say": "어의대동제 주간이라 저녁마다 운동장 쪽에서 음악이 넘어와요. 테크뇽 탈도 쉴 틈이 없대요.",
+   "sayEn": "It's Eoui Daedongje week, so music drifts over from the field every evening. The Tech-nyong costume never gets a break."
   },
   {
    "id": "final",
@@ -236,5 +236,70 @@
    "say": "겨울엔 불암산 능선에 눈이 얹힌 게 학교에서도 보여요.",
    "sayEn": "In winter you can see snow on the Buramsan ridge from campus."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "오늘은 붕어방 벤치에 딱 한 자리가 비어 있다.",
+    "en": "Today exactly one bench by the Bungeobang pond is free."
+   },
+   {
+    "t": "경춘선 숲길을 걷다 보면 미뤄 둔 고민 하나가 정리된다.",
+    "en": "A walk on the old Gyeongchun rail trail sorts out one worry you have been putting off."
+   },
+   {
+    "t": "다산관 붉은 벽돌 앞에서 찍은 사진이 유난히 잘 나오는 날.",
+    "en": "A day when photos taken against the red bricks of Dasan Hall come out unusually well."
+   },
+   {
+    "t": "테크뇽 파란 뿔처럼 집중력이 오래 간다. 열람실 자리도 금방 난다.",
+    "en": "Your focus lasts like Tech-nyong's blue horn. A reading room seat opens up fast, too."
+   },
+   {
+    "t": "불암산 능선이 또렷한 날이다. 수업 끝나고 고개를 들어 보자.",
+    "en": "Buramsan's ridge is sharp today. Look up after class."
+   },
+   {
+    "t": "공릉동 국수거리에서 반가운 얼굴을 마주친다.",
+    "en": "You bump into a familiar face on Gongneung-dong's noodle street."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐉",
+    "n": "테크뇽 키링",
+    "en": {
+     "n": "Tech-nyong keyring"
+    }
+   },
+   {
+    "i": "🌲",
+    "n": "소나무 솔방울",
+    "en": {
+     "n": "Pine cone from the school tree"
+    }
+   },
+   {
+    "i": "🎫",
+    "n": "경춘선 옛 승차권",
+    "en": {
+     "n": "Old Gyeongchun Line ticket"
+    }
+   },
+   {
+    "i": "🍜",
+    "n": "공릉동 국수 한 그릇",
+    "en": {
+     "n": "Bowl of Gongneung-dong noodles"
+    }
+   },
+   {
+    "i": "🧱",
+    "n": "붉은 벽돌 책갈피",
+    "en": {
+     "n": "Red brick bookmark"
+    }
+   }
+  ]
+ }
 }
