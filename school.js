@@ -212,3 +212,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["부대찌개", "Army base stew", "🍲", 1.14, 170], ["공릉동 국수", "Gongneung noodles", "🍜", 1.17, 110]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키백과(다산관, 창학관 등록문화재 제12호, 대륙관 제369호), 서울시 미디어허브 사진 기사(경성제대 이공학부 본관, 중앙 탑과 현관), 대학저널 기사(고풍스러운 옛 건물과 새 건물이 어울림). 옛 본관들은 화강석, 프론티어관과 테크노큐브 같은 고층 새 건물은 유리, 나머지 강의동은 벽돌과 콘크리트
+window.SCHOOL.facades = { mix: {"brick": 0.45, "ribbon": 0.35, "glass": 0.1, "stone": 0.1}, names: [["다산관|창학관|대륙관", "stone"], ["대학본부|100주년기념관", "stone"], ["도서관", "stone"], ["프론티어관|테크노큐브|상상관|서울테크노파크$|미래관|창업보육센터", "glass"], ["학사$", "dorm"]], tint: {"stone": "#ece4d8"} };
