@@ -56,6 +56,22 @@
   {
    "t": "봄엔 사진 찍는 사람이 많아요. 어디서 찍어도 배경이 좋거든요.",
    "en": "In spring lots of people take photos. Every background works."
+  },
+  {
+   "t": "7호선 공릉역에서 내려 조금만 걸으면 정문이에요. 지각 핑계 대기 어려운 거리예요.",
+   "en": "From Gongneung Station on Line 7 it's a short walk to the main gate. Too close to blame being late on the commute."
+  },
+  {
+   "t": "새로 생기는 양자 학과 얘기에 물리 좋아하는 친구가 아쉬워해요. 1년만 늦게 태어날걸 그랬대요.",
+   "en": "My physics-loving friend is jealous of the new quantum department. Says they should've been born a year later."
+  },
+  {
+   "t": "중랑천 자전거길이 가까워서 봄엔 벚꽃 보며 페달 밟기 좋아요.",
+   "en": "The Jungnangcheon bike path is close, so spring rides under cherry blossoms are easy."
+  },
+  {
+   "t": "붉은 벽돌 건물에 첫눈 오면 사진 찍는 줄이 생겨요.",
+   "en": "When the first snow lands on the red brick buildings, a line forms for photos."
   }
  ],
  "near": [
@@ -93,6 +109,71 @@
    "rx": "체육관",
    "t": "체육관 다녀오면 다음 수업은 조금 졸려요. 그래도 개운해요.",
    "en": "After the gym I'm a bit sleepy in the next class. Still refreshed though."
+  },
+  {
+   "rx": "붕어방",
+   "t": "붕어방 물가에 앉아 있으면 테크뇽이 어디 숨어 있나 괜히 물속을 보게 돼요.",
+   "en": "Sitting by Bungeobang pond, I find myself peering into the water for Technyong."
+  },
+  {
+   "rx": "100주년기념관",
+   "t": "100주년기념관 앞에 서면 학교 나이가 실감 나요. 저보다 백 살쯤 많아요.",
+   "en": "Standing at the Centennial Hall, the school's age sinks in. It's about a hundred years older than me."
+  },
+  {
+   "rx": "미래관",
+   "t": "미래관 계단에서 팀플 회의하는 사람들 목소리가 울려요.",
+   "en": "Team project meetings echo up the stairwell of Mirae Hall."
+  },
+  {
+   "rx": "무궁관|어의관|청운관|혜성관",
+   "t": "강의동 이름 외우는 데만 한 학기 걸렸어요. 이젠 눈 감고도 찾아가요.",
+   "en": "It took me a whole semester to learn the lecture hall names. Now I can find them with my eyes closed."
+  },
+  {
+   "rx": "프론티어관|창조관|상상관",
+   "t": "복도 끝에 시제품 상자가 쌓여 있어요. 이 학교에선 다들 뭔가를 만들고 있어요.",
+   "en": "Prototype boxes pile up at the end of the hall. Everyone here is building something."
+  },
+  {
+   "rx": "테크노큐브",
+   "t": "테크노큐브 쪽은 밤에도 실험 장비 돌아가는 소리가 나요.",
+   "en": "Over by Techno Cube, lab equipment hums even at night."
+  },
+  {
+   "rx": "도예관",
+   "t": "도예관 가마에서 작품 꺼내는 날은 다들 숨죽이고 지켜봐요.",
+   "en": "On kiln-opening day at the ceramics building, everyone holds their breath."
+  },
+  {
+   "rx": "서울과학기술대학교 미술관",
+   "t": "미술관 전시 바뀌는 날엔 일부러 길을 돌아가요.",
+   "en": "When the art museum changes its show, I take the long way round on purpose."
+  },
+  {
+   "rx": "학생 제1식당|학생 제2 식당",
+   "t": "제1식당이냐 제2식당이냐가 점심마다 제일 큰 고민이에요.",
+   "en": "Cafeteria one or cafeteria two: that's the biggest decision of every lunch."
+  },
+  {
+   "rx": "종합스타디움",
+   "t": "종합스타디움 트랙에서 저녁마다 달리는 사람들이 있어요. 불암산 노을이 보너스래요.",
+   "en": "People run the stadium track every evening. The Buramsan sunset is a bonus."
+  },
+  {
+   "rx": "경춘선 숲길|경춘숲공원",
+   "t": "경춘선 숲길 레일 위를 걸으면 옛날 기차 소리가 들리는 것 같아요.",
+   "en": "Walking the old Gyeongchun rails, I almost hear the trains of the past."
+  },
+  {
+   "rx": "하이테크관 재건축",
+   "t": "공사 가림막 너머로 새 건물이 올라가요. 졸업 전에 들어가 볼 수 있을까요.",
+   "en": "A new building rises behind the construction fence. Maybe I'll get inside before I graduate."
+  },
+  {
+   "rx": "국제관",
+   "t": "국제관 앞에선 여러 나라 말로 기말고사 걱정을 해요. 걱정은 다 똑같아요.",
+   "en": "Outside the International Hall people worry about finals in many languages. The worries are all the same."
   }
  ],
  "seasons": [
