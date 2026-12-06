@@ -72,6 +72,14 @@
   {
    "t": "붉은 벽돌 건물에 첫눈 오면 사진 찍는 줄이 생겨요.",
    "en": "When the first snow lands on the red brick buildings, a line forms for photos."
+  },
+  {
+   "t": "산업디자인 학생들이 직접 기획하고 운영하는 소우스 전시가 있대요. 작품뿐 아니라 만드는 과정도 궁금해요.",
+   "en": "Industrial design students organize their own SOSE* exhibition. I want to see the process as well as the work."
+  },
+  {
+   "t": "전시용 안내판을 만드는 게임 팀인데요, 제일 어려운 건 화살표가 아니라 처음 온 사람의 눈으로 보는 일이래요.",
+   "en": "I'm on a fictional exhibition team making signs. The hard part isn't drawing arrows, it's seeing things through a first-time visitor's eyes."
   }
  ],
  "near": [
@@ -174,6 +182,16 @@
    "rx": "국제관",
    "t": "국제관 앞에선 여러 나라 말로 기말고사 걱정을 해요. 걱정은 다 똑같아요.",
    "en": "Outside the International Hall people worry about finals in many languages. The worries are all the same."
+  },
+  {
+   "rx": "100주년기념관",
+   "t": "2026년 9월 소우스 전시가 이 기념관에서 열렸어요. 게임에서는 직접 전시 준비 역할을 골라 볼 수 있어요.",
+   "en": "The September 2026 SOSE* exhibition was held in this hall. In the game you can choose an exhibition crew role."
+  },
+  {
+   "rx": "다빈치관",
+   "t": "가상의 디자인 과제로 안내판을 스케치하고 있어요. 멀리서도 잘 읽히는 게 목표예요.",
+   "en": "I'm sketching a sign for a fictional design assignment. The goal is to make it readable from far away."
   }
  ],
  "seasons": [

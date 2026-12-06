@@ -315,6 +315,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "sose-exhibit",
+   "icon": "🎨",
+   "n": "소우스 전시 준비팀",
+   "d": "학생 주도 산업디자인 전시 SOSE*에서 영감을 받은 창작 역할. 공릉에서 전시할 안내판 시제품을 준비한다.",
+   "color": "#7954a8",
+   "xp": 160,
+   "en": {
+    "n": "SOSE* Exhibition Crew",
+    "d": "A fictional role inspired by the student-led SOSE* industrial design exhibition. Prepare a prototype wayfinding sign in Gongneung."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 전시팀과 만나기",
+     "say": "팀원이 말한다. '첫 방문객도 길을 찾게 해 보자. 화살표 하나에도 이유가 있어야 해.'",
+     "en": {
+      "t": "Meet the exhibition team at the gate",
+      "say": "A teammate says, 'Help even first-time visitors find their way. Every arrow needs a reason.'"
+     }
+    },
+    {
+     "b": "도서관/정보전산원",
+     "t": "도서관에서 안내 디자인 자료 조사하기(E)",
+     "say": "글자 크기와 대비를 비교한다. 예쁘기만 해서는 멀리서 읽을 수 없다는 걸 알았다.",
+     "en": {
+      "t": "Research wayfinding design at the library (E)",
+      "say": "You compare type size and contrast. Looking pretty is not enough if the text cannot be read from a distance."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "다빈치관 앞 공원에서 시제품 스케치하기",
+     "say": "친구가 말한다. '지도를 처음 보는 사람에게도 설명해 봐.' 화살표를 하나 줄이고 여백을 넓힌다.",
+     "en": {
+      "t": "Sketch a prototype at Davinci Hall Park",
+      "say": "A friend says, 'Explain it to someone seeing the map for the first time.' You remove an arrow and add breathing room."
+     }
+    },
+    {
+     "b": "100주년기념관",
+     "t": "100주년기념관에서 모의 전시 열기(E)",
+     "say": "게임 속 모의 전시를 마친다. 실제 SOSE* 2026 전시는 이 기념관에서 9월 7일부터 13일까지 열렸다. 우리 팀의 안내판과 대화는 창작이다.",
+     "en": {
+      "t": "Open the mock exhibition at Centennial Hall (E)",
+      "say": "You finish the game's mock exhibition. The real SOSE* 2026 exhibition took place in this hall from September 7 to 13. Your team's sign and dialogue are fictional."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "붕어방에서 전시 회고하기",
+     "say": "관람객이 길을 잘 찾았다는 가상의 피드백을 기록한다. 다음 작품은 만드는 사람보다 쓰는 사람을 먼저 생각하기로 했다.",
+     "en": {
+      "t": "Reflect on the exhibition at Bungeobang Pond",
+      "say": "You record fictional feedback that visitors found their way. Next time, you decide to think about the user before the maker."
+     }
+    }
+   ]
   }
  ]
 }

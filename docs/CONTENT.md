@@ -38,3 +38,8 @@
 | 서울 소재 유일 국립종합대학, 2025년 중앙일보 대학평가 국립대 1위, 2027학년도 모집 2,515명과 수시 1,747명(69.5%), 양자융합물리학과 신설 18명, ST자유전공학부(인문) 신설 | 전자신문 2026-08-19 https://www.etnews.com/20260819000172 |
 
 lore.json에 더한 near 대사 13개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.
+
+## SOSE* 전시 준비 역할 (2026-12-06)
+- 학생 주도 산업디자인 전시의 운영 방식 및 2026년 9월 7~13일 백주년기념관 개최 정보: 학생 전시 공식 소개 https://www.sose.co.kr/ko/about (2026-12-06 확인).
+- 산업디자인 교육 배경: 학교 조형대학 공식 안내 https://www.seoultech.ac.kr/univ/univ/mol/intro 및 산업디자인 교육과정 https://www.adiga.kr/ucp/cls/uni/classUnivDetail.do?menuId=PCCLSINF2000&ruCd=0229181&searchSyr=2026&unvCd=0000036 . 대학 위치 및 국립대 분류는 https://ko.wikipedia.org/wiki/서울과학기술대학교 에서도 확인. 나무위키는 접속 실패로 근거에 사용하지 않음.
+- 역할의 안내판 과제, 팀원, 대화, 모의 전시와 피드백은 게임 창작이며 실제 전시 참가자나 작품을 재현하지 않음. 기존 campus.json의 정문, 도서관/정보전산원, 다빈치관 앞 공원, 100주년기념관, 붕어방을 활용. 이미지나 실제 참가자 정보 사용 없음.
