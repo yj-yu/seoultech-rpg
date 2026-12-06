@@ -306,6 +306,80 @@
     "https://www.seoultech.ac.kr/service/info/news/?bidx=553062&bnum=3596&cate=14&do=commonview&nowpage=14&searchtext=&searchtype=1",
     "https://www.seoultech.ac.kr/life/facility/art"
    ]
+  },
+  {
+   "id": "triga",
+   "icon": "⚛️",
+   "n": "공릉동 첫 원자로",
+   "intro": "학교 옆 동네 공릉동에는 이 나라 첫 연구용 원자로가 있었다. 1962년에 처음 켜져 33년 동안 연구에 쓰였고, 꺼진 뒤에는 남길지 헐지를 두고 오래 이야기가 이어졌다. 그 길을 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^원자력병원$"
+     },
+     "n": "원자력이라는 이름",
+     "t": "이 동네에 원자력 이름이 붙은 병원이 있는 데는 까닭이 있다. 1959년 연구용 원자로를 들여오기로 정했고, 1962년 공릉동에서 트리가 마크-2가 처음 가동되었다. 국내 첫 연구용 원자로다.",
+     "en": {
+      "n": "Why 'atomic' is in the name",
+      "t": "There's a reason a hospital here carries the word 'atomic'. In 1959 Korea decided to bring in a research reactor, and in 1962 the TRIGA Mark-II started up here in Gongneung-dong, the country's first research reactor."
+     }
+    },
+    {
+     "at": {
+      "near": "^100주년기념관$"
+     },
+     "n": "서른세 해의 실험",
+     "t": "원자로는 1995년까지 33년 동안 원자력, 물리학, 화학, 핵의학 연구에 쓰였다. 원자력을 공부할 사람들을 길러 낸 실험실이기도 했다. 이 학교가 공학 인재를 키워 온 세월과 나란히 흘렀다.",
+     "en": {
+      "n": "Thirty-three years of experiments",
+      "t": "Until 1995 the reactor served 33 years of research in nuclear engineering, physics, chemistry, and nuclear medicine, and trained the people who would study atomic energy. Those years ran alongside this school's own long history of training engineers."
+     }
+    },
+    {
+     "at": {
+      "near": "^다빈치관$"
+     },
+     "n": "남길까 헐까",
+     "t": "원자로실 건물은 20세기 후반을 대표하는 건축가가 설계해 건축사로도 가치가 있다. 2007년에는 원자로 본체만 남기고 원자로실과 부속 건물은 헐기로 했고, 2013년 원자로가 국가등록문화유산이 되었다. 기계는 남고 그것을 감싼 집은 헐릴 처지였다.",
+     "en": {
+      "n": "Keep it or tear it down?",
+      "t": "The reactor hall was designed by one of Korea's leading late twentieth century architects and has value in architectural history too. In 2007 it was agreed to keep only the reactor itself and demolish the hall and annex buildings, and in 2013 the reactor became a registered national heritage item. The machine would stay while the house around it came down."
+     }
+    },
+    {
+     "at": {
+      "near": "^어의관$"
+     },
+     "n": "여섯 달의 멈춤",
+     "t": "2026년 7월 1일, 철거가 진행되던 원자로실과 부속 건물이 임시 국가등록문화유산이 되어 6개월 동안 철거가 멈췄다. 그 안에 정식 등록을 신청하지 않으면 임시 등록은 사라진다. 오래된 건물을 남길지는 그것을 기억하는 사람들의 몫이다.",
+     "en": {
+      "n": "A six-month pause",
+      "t": "On July 1, 2026, the reactor hall and annexes, already partly demolished, were made temporary registered national heritage, halting demolition for six months. If no formal registration is filed in that time, the temporary status lapses. Whether an old building stays is up to the people who remember it."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "국내 첫 연구용 원자로 트리가 마크-2가 공릉동에서 처음 가동된 해는?",
+    "o": [
+     "1962년",
+     "1978년",
+     "1995년"
+    ],
+    "a": 0,
+    "en": {
+     "q": "In what year did Korea's first research reactor, the TRIGA Mark-II, start up in Gongneung-dong?",
+     "o": [
+      "1962",
+      "1978",
+      "1995"
+     ]
+    }
+   },
+   "en": {
+    "n": "Gongneung's First Reactor",
+    "intro": "Gongneung-dong, next to campus, was home to Korea's first research reactor. First switched on in 1962, it served research for 33 years, and after it shut down a long debate followed over whether to keep or demolish it. Walk the story."
+   }
   }
  ],
  "finds": [
@@ -516,9 +590,15 @@
      "I broke a horn rescuing a student who fell in the water. They say the scar is a mark of courage.",
      "A piece of that horn is somewhere by the pond. And please don't toss coins in. This is my home."
     ],
-    "after": ["You made it around! Did you find the horn piece? If not, that's fine. The pond gives things back eventually.", "Come back in spring. When flowers bloom around Bungeobang, even I want to take the costume off for a photo."]
+    "after": [
+     "You made it around! Did you find the horn piece? If not, that's fine. The pond gives things back eventually.",
+     "Come back in spring. When flowers bloom around Bungeobang, even I want to take the costume off for a photo."
+    ]
    },
-   "after": ["다 돌고 왔구나! 뿔 조각은 찾았어? 못 찾았어도 괜찮아. 연못이 언젠가 돌려줄 거야.", "봄에 다시 와. 붕어방 둘레에 꽃이 피면 나도 탈 벗고 사진 찍고 싶어지거든."]
+   "after": [
+    "다 돌고 왔구나! 뿔 조각은 찾았어? 못 찾았어도 괜찮아. 연못이 언젠가 돌려줄 거야.",
+    "봄에 다시 와. 붕어방 둘레에 꽃이 피면 나도 탈 벗고 사진 찍고 싶어지거든."
+   ]
   },
   {
    "id": "bluereader",
@@ -571,9 +651,15 @@
      "The school changed names so many times my parents still use an old one. The current name dates from September 2010.",
      "Follow the route that starts from the Eouigung site in 1910. There's a brick fragment around here too."
     ],
-    "after": ["You walked it all. Once you reach the main office, more than a century of moving lines up in a row.", "I took my graduation photo on the Dasan Hall steps. Those steps haven't changed a bit."]
+    "after": [
+     "You walked it all. Once you reach the main office, more than a century of moving lines up in a row.",
+     "I took my graduation photo on the Dasan Hall steps. Those steps haven't changed a bit."
+    ]
    },
-   "after": ["끝까지 걸었네요. 대학본부까지 오면 백 년 넘는 이사가 한 줄로 이어져 보이지요.", "저는 졸업식 날 다산관 계단에서 사진을 찍었어요. 그 계단, 지금도 그대로예요."]
+   "after": [
+    "끝까지 걸었네요. 대학본부까지 오면 백 년 넘는 이사가 한 줄로 이어져 보이지요.",
+    "저는 졸업식 날 다산관 계단에서 사진을 찍었어요. 그 계단, 지금도 그대로예요."
+   ]
   },
   {
    "id": "railwalker",
@@ -600,9 +686,15 @@
      "The campus over there is a popular drama filming spot. I've seen shoots near the main gate a few times.",
      "There should be a wooden chip from an old sleeper. Take it as a keepsake. And catch the sunset toward Buramsan."
     ],
-    "after": ["Did you see Buramsan? At dusk the ridge turns red, almost the color of the campus bricks.", "Come again in autumn. When the trees by the tracks turn, twice as many people come out to walk."]
+    "after": [
+     "Did you see Buramsan? At dusk the ridge turns red, almost the color of the campus bricks.",
+     "Come again in autumn. When the trees by the tracks turn, twice as many people come out to walk."
+    ]
    },
-   "after": ["불암산까지 보고 왔어요? 해 질 녘엔 능선이 붉어져서 학교 벽돌 색이랑 비슷해져요.", "가을에 다시 와요. 철길 옆 나무들이 물들면 걷는 사람이 두 배로 늘어요."]
+   "after": [
+    "불암산까지 보고 왔어요? 해 질 녘엔 능선이 붉어져서 학교 벽돌 색이랑 비슷해져요.",
+    "가을에 다시 와요. 철길 옆 나무들이 물들면 걷는 사람이 두 배로 늘어요."
+   ]
   },
   {
    "id": "feststaff",
@@ -629,9 +721,15 @@
      "Setting up the stage is tiring, but the moment the first song plays, it all goes away.",
      "Tech-nyong's red-horn light should still be on the field. You'll notice it while you run around."
     ],
-    "after": ["Back from the loop? During the festival, the whole path you just walked turns into booths.", "My favorite moment is when the first stage lights come on. Come see it in May."]
+    "after": [
+     "Back from the loop? During the festival, the whole path you just walked turns into booths.",
+     "My favorite moment is when the first stage lights come on. Come see it in May."
+    ]
    },
-   "after": ["한 바퀴 돌고 왔어요? 축제 땐 지금 걸은 길이 전부 부스로 바뀌어요.", "저는 첫 무대 조명이 켜지는 순간이 제일 좋아요. 5월에 꼭 와서 봐요."]
+   "after": [
+    "한 바퀴 돌고 왔어요? 축제 땐 지금 걸은 길이 전부 부스로 바뀌어요.",
+    "저는 첫 무대 조명이 켜지는 순간이 제일 좋아요. 5월에 꼭 와서 봐요."
+   ]
   },
   {
    "id": "gongneung-art-student",
@@ -668,46 +766,46 @@
   }
  ],
  "clubs": [
- {
-  "n": "록 밴드 동아리 Semachi",
-  "d": "정기 공연으로 록 밴드 음악을 들려준다. 합주가 끝나면 다음 곡 셋리스트 회의.",
-  "en": {
-   "n": "Semachi rock band club",
-   "d": "They play rock at regular concerts. After practice comes the setlist meeting for the next show."
-  }
- },
- {
-  "n": "농구 동아리 SPABA",
-  "d": "스포츠맨십을 앞세우는 농구 동아리. 슛 연습 줄이 천막 앞까지 이어진다.",
-  "en": {
-   "n": "SPABA basketball club",
-   "d": "A basketball club that puts sportsmanship first. The line for shooting practice reaches the tent."
-  }
- },
- {
-  "n": "사진 동아리 Eoeui Sajin Ban",
-  "d": "사진 예술과 촬영 기술을 함께 익힌다. 붕어방 물빛이 단골 소재.",
-  "en": {
-   "n": "Eoeui Photo Club",
-   "d": "They learn photographic art and camera skills together. The light on Bungeobang pond is a favorite subject."
-  }
- },
- {
-  "n": "보드게임 동아리 TABOTA",
-  "d": "보드게임으로 친해지는 동아리. 한 판만 하자던 게임이 세 판째다.",
-  "en": {
-   "n": "TABOTA board game club",
-   "d": "A club that makes friends over board games. The just one round game is now on round three."
-  }
- },
- {
-  "n": "천문 동아리 Sirius",
-  "d": "밤하늘의 별을 관측한다. 맑은 날은 운동장 한쪽에 망원경을 세운다.",
-  "en": {
-   "n": "Sirius astronomy club",
-   "d": "They observe the night sky. On clear evenings a telescope goes up at the edge of the field."
-  }
- },
- null
-]
+  {
+   "n": "록 밴드 동아리 Semachi",
+   "d": "정기 공연으로 록 밴드 음악을 들려준다. 합주가 끝나면 다음 곡 셋리스트 회의.",
+   "en": {
+    "n": "Semachi rock band club",
+    "d": "They play rock at regular concerts. After practice comes the setlist meeting for the next show."
+   }
+  },
+  {
+   "n": "농구 동아리 SPABA",
+   "d": "스포츠맨십을 앞세우는 농구 동아리. 슛 연습 줄이 천막 앞까지 이어진다.",
+   "en": {
+    "n": "SPABA basketball club",
+    "d": "A basketball club that puts sportsmanship first. The line for shooting practice reaches the tent."
+   }
+  },
+  {
+   "n": "사진 동아리 Eoeui Sajin Ban",
+   "d": "사진 예술과 촬영 기술을 함께 익힌다. 붕어방 물빛이 단골 소재.",
+   "en": {
+    "n": "Eoeui Photo Club",
+    "d": "They learn photographic art and camera skills together. The light on Bungeobang pond is a favorite subject."
+   }
+  },
+  {
+   "n": "보드게임 동아리 TABOTA",
+   "d": "보드게임으로 친해지는 동아리. 한 판만 하자던 게임이 세 판째다.",
+   "en": {
+    "n": "TABOTA board game club",
+    "d": "A club that makes friends over board games. The just one round game is now on round three."
+   }
+  },
+  {
+   "n": "천문 동아리 Sirius",
+   "d": "밤하늘의 별을 관측한다. 맑은 날은 운동장 한쪽에 망원경을 세운다.",
+   "en": {
+    "n": "Sirius astronomy club",
+    "d": "They observe the night sky. On clear evenings a telescope goes up at the edge of the field."
+   }
+  },
+  null
+ ]
 }
