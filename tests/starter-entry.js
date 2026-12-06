@@ -13,8 +13,19 @@ module.exports=async({browser,base,out})=>{
    // mobile #b-act (gwanak-theme.css). Complete onboarding like mobiletest.js
    // before freezing frame hooks. Do not dismiss cards during the actual ride.
    stage="role selection";
-   await page.evaluate(()=>window.__g.role.setRole("fresh"));
+   // A fresh spawn already inside its first landmark must actually finish that
+   // step before dismissing onboarding. Slow software rendering can delay the
+   // arrival card until after a fixed number of dismissals (run 47642032878).
+   const spawnArrival=await page.evaluate(()=>{
+    const K=window.__g;K.role.setRole("fresh");
+    const step=K.role.state.step,t=K.role.target(),p=K.player.pos;
+    return step===0&&!!t&&Number.isFinite(t.r)&&Math.hypot(p.x-t.x,p.z-t.z)<t.r;
+   });
    await page.waitForFunction(()=>window.__g.role.state.role==="fresh");
+   if(spawnArrival){
+    stage="initial landmark arrival";
+    await page.waitForFunction(()=>window.__g.role.state.step>0,null,{timeout:120000});
+   }
    for(let i=0;i<4;i++){
     await page.waitForTimeout(700);
     await page.evaluate(()=>window.__g.closeCard());
